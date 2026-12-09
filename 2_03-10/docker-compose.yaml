@@ -1,0 +1,9 @@
+services:
+  frontend:
+    image: casgomp/frontend
+    ports:
+      - 5001:5001
+  backend:
+    image: casgomp/backend
+    ports:
+      - 8080:8080
