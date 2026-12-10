@@ -5,5 +5,12 @@ services:
       - 5001:5001
   backend:
     image: casgomp/backend
+    restart: unless-stopped
     ports:
       - 8080:8080
+    environment:
+      - REDIS_HOST=redis
+  redis:
+    image: redis
+    volumes:
+      - ./redis:/data
