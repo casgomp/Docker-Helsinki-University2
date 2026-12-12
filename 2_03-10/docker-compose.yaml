@@ -1,13 +1,13 @@
 services:
   frontend:
     image: casgomp/frontend
-    ports:
-      - 5001:5001
+    #ports:
+    #  - 5001:5001
   backend:
     image: casgomp/backend
     restart: unless-stopped
-    ports:
-      - 8080:8080
+    #ports:
+    #  - 8080:8080
     environment:
       - REDIS_HOST=redis
       - POSTGRES_HOST=db
